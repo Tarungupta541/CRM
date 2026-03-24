@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-10T13:22:43 IST" name="Default suite" finished-at="2026-03-10T13:23:16 IST" duration-ms="33575">
+    <groups>
+    </groups>
+    <test started-at="2026-03-10T13:22:43 IST" name="Default test" finished-at="2026-03-10T13:23:16 IST" duration-ms="33575">
+      <class name="crm.ninza.contacts.CreateContactTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:crm.ninza.contacts.CreateContactTest@53fb3dab]" started-at="2026-03-10T13:22:43 IST" name="openBrowser" finished-at="2026-03-10T13:22:47 IST" duration-ms="4332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:crm.ninza.contacts.CreateContactTest@53fb3dab]" started-at="2026-03-10T13:22:47 IST" name="login" finished-at="2026-03-10T13:22:53 IST" duration-ms="5635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="ContactTest()[pri:0, instance:crm.ninza.contacts.CreateContactTest@53fb3dab]" started-at="2026-03-10T13:22:53 IST" name="ContactTest" finished-at="2026-03-10T13:23:04 IST" duration-ms="10861" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Contact_Id Contact Name Organization Department Title Office Phone Mobile Email Campaign_Id Actions
+CON01088 Amit Qspider Skills up 7894561230 CAM00001 
+CON01086 Contact_29754 Organization_29754 string string string 8546329754 hedunrwngsm@gmail.com CAM08781 
+CON01085 Suman Kumar Wipro Marketing HR 1002022012 7894545555 suman@gmail.com CAM08716 
+CON01081 Abhi Qsp AT yuhn 9087654321 9856321452 abhi5@gmail.com CAM00001 
+CON01080 ANUSHREE ROBOWAVE5 STRING AUTOMATION 9562485632 Hanu23@gmail.com CAM07776 
+CON01076 niyNUUMT mirindaTestng Liquids SoftDrinks 8888888991 7867588843 WLPROdreec@fh.com CAM08715 
+CON01075 niyWFRCS mirindaTestng Liquids SoftDrinks 8888888991 7867583056 YABJYdreec@fh.com CAM08714 
+CON01074 niyMXXAZ mirindaTestng Liquids SoftDrinks 8888888991 7867586048 ALZCBdreec@fh.com CAM08713 
+CON01073 niyAQWAB mirindaTestng Liquids SoftDrinks 8888888991 7867583230 TVHRGdreec@fh.com CAM08711 
+CON01072 niyAWKCD mirindaTestng Liquids SoftDrinks 8888888991 7867584235 BEVNJdreec@fh.com CAM08704 ] but found [Amit]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Contact_Id Contact Name Organization Department Title Office Phone Mobile Email Campaign_Id Actions
+CON01088 Amit Qspider Skills up 7894561230 CAM00001 
+CON01086 Contact_29754 Organization_29754 string string string 8546329754 hedunrwngsm@gmail.com CAM08781 
+CON01085 Suman Kumar Wipro Marketing HR 1002022012 7894545555 suman@gmail.com CAM08716 
+CON01081 Abhi Qsp AT yuhn 9087654321 9856321452 abhi5@gmail.com CAM00001 
+CON01080 ANUSHREE ROBOWAVE5 STRING AUTOMATION 9562485632 Hanu23@gmail.com CAM07776 
+CON01076 niyNUUMT mirindaTestng Liquids SoftDrinks 8888888991 7867588843 WLPROdreec@fh.com CAM08715 
+CON01075 niyWFRCS mirindaTestng Liquids SoftDrinks 8888888991 7867583056 YABJYdreec@fh.com CAM08714 
+CON01074 niyMXXAZ mirindaTestng Liquids SoftDrinks 8888888991 7867586048 ALZCBdreec@fh.com CAM08713 
+CON01073 niyAQWAB mirindaTestng Liquids SoftDrinks 8888888991 7867583230 TVHRGdreec@fh.com CAM08711 
+CON01072 niyAWKCD mirindaTestng Liquids SoftDrinks 8888888991 7867584235 BEVNJdreec@fh.com CAM08704 ] but found [Amit]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at crm.ninza.contacts.CreateContactTest.ContactTest(CreateContactTest.java:54)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ContactTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:crm.ninza.contacts.CreateContactTest@53fb3dab]" started-at="2026-03-10T13:23:04 IST" name="logout" finished-at="2026-03-10T13:23:11 IST" duration-ms="7545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:crm.ninza.contacts.CreateContactTest@53fb3dab]" started-at="2026-03-10T13:23:11 IST" name="closeBrowser" finished-at="2026-03-10T13:23:16 IST" duration-ms="5074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- crm.ninza.contacts.CreateContactTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
